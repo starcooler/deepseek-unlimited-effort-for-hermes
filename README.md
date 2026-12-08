@@ -62,7 +62,7 @@ Hermes 的系统提示词是按段拼起来的。这个插件注册了其中一�
 **1. 装。**
 
 ```bash
-hermes plugins install <this-repo> --enable
+hermes plugins install https://github.com/starcooler/deepseek-unlimited-effort-for-hermes --enable
 ```
 
 也可以在桌面版 **设置 → 插件** 里填仓库地址。
