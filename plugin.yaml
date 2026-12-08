@@ -1,7 +1,7 @@
 name: unlimited-effort
 version: "0.2.0"
 description: "Hermes port of dsh-unlimited-effort: registers a plugin system prompt section telling the model its token budget is unlimited, so it stops rationing output and reasoning. Flip the infinity switch beside the model pill to turn it on or off, or override the sentence via plugins.unlimited_effort.text."
-author: "Hermes Agent (port of lizilong1993/dsh-unlimited-effort)"
+author: "Michael ZHANG (starcooler) <https://github.com/starcooler> — port of lizilong1993/dsh-unlimited-effort"
 kind: standalone
 manifest_version: 2
 tags:

@@ -148,4 +148,12 @@ desktop/                     桌面侧，启动时铺进 desktop-plugins/
 
 <br>
 
+## 作者
+
+[**Michael ZHANG**](https://github.com/starcooler)（GitHub：`starcooler`）——Hermes 端口由我做，有问题直接提 Issue 或者找我。
+
+原始创意来自 [**lizilong1993**](https://github.com/lizilong1993) 的 [`dsh-unlimited-effort`](https://github.com/lizilong1993/dsh-unlimited-effort)。原插件是给 DeepSeek Harness 做的，思路和默认提示词都出自那里；这个仓库只是把它搬到 Hermes 的插件接口上，功劳归原作者。
+
+<br>
+
 MIT · 社区插件，与 Nous Research 无关。Hermes 的名称和标识归其所有者。
