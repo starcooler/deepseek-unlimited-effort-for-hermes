@@ -1,0 +1,6 @@
+{
+  "name": "unlimited-effort",
+  "label": "Unlimited Effort",
+  "version": "0.1.0",
+  "description": "An infinity switch beside the model pill: while it is on, every session's system prompt carries an unlimited-token-budget notice."
+}

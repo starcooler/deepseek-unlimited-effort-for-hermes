@@ -1,0 +1,7 @@
+{
+  "name": "unlimited-effort",
+  "label": "Unlimited Effort",
+  "version": "1.0.0",
+  "description": "Backend for the composer infinity switch (switch state + prompt refresh).",
+  "api": "plugin_api.py"
+}

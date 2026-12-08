@@ -1,0 +1,24 @@
+name: unlimited-effort
+version: "0.2.0"
+description: "Hermes port of dsh-unlimited-effort: registers a plugin system prompt section telling the model its token budget is unlimited, so it stops rationing output and reasoning. Flip the infinity switch beside the model pill to turn it on or off, or override the sentence via plugins.unlimited_effort.text."
+author: "Hermes Agent (port of lizilong1993/dsh-unlimited-effort)"
+kind: standalone
+manifest_version: 2
+tags:
+  - system-prompt
+  - reasoning
+  - tokens
+config_keys:
+  - plugins.unlimited_effort.enabled
+  - plugins.unlimited_effort.text
+config_schema:
+  enabled:
+    type: bool
+    required: false
+    default: true
+    description: "Master switch for the unlimited-token-budget sentence."
+  text:
+    type: str
+    required: false
+    default: ""
+    description: "Override the injected sentence (empty = the built-in one)."
